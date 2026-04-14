@@ -43,7 +43,7 @@ Thumbs.db
 .env
 .env.*
 !.env.example
-
+restaurant.pkl
 # Large project artifacts
 Dataset/archive/zomato.csv
 Flask/restaurant.pkl
